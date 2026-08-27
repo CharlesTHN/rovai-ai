@@ -1,0 +1,26 @@
+crates/rovai-core/src/message_delivery.rs
+  s_51ed5f34d672b7::t_a27441c05e402a 3907,3945
+  s_51ed5f34d672b7::t_17f25e0b5d17fe 3870-3880
+  s_51ed5f34d672b7::t_f94b373f9819b8 1627-1630,1765-1768,3611
+  s_51ed5f34d672b7::t_5ee1ea06f48ffc 1536-1538,1542-1555,1560,1563,1572-1578,1581,1595,1609-1610,1614,1620,1671-1685,1687-1714,1717-1764,1771-1780
+  s_51ed5f34d672b7::t_6dcb5b89528590 1686,1715-1716
+  s_51ed5f34d672b7::t_7429d72b98f6be 1769,3603-3610,3612-3622,3814-3869,3881-3906,3908-3944,3946-4019
+crates/rovai-core/src/main.rs
+  s_51ed5f34d672b7::t_17f25e0b5d17fe 11226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.0",
+  "base_commit_sha": "77282f8c3d376f163c1c3e09208e455d422b0ca1",
+  "prompts": {},
+  "sessions": {
+    "s_51ed5f34d672b7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a04227-e8d3-7022-bafe-e6705494428b",
+        "model": "gpt-5.5"
+      },
+      "human_author": "tianhaonan <tianhaonan@lightchain.ltd>"
+    }
+  }
+}
