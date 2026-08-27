@@ -1,0 +1,21 @@
+apps/desktop/src/renderer/src/memory-review-drawer.test.ts
+  s_51ed5f34d672b7::t_9e63de04de8e43 1-69
+apps/desktop/src/renderer/src/styles.css
+  s_51ed5f34d672b7::t_937e8b05295203 1134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.0",
+  "base_commit_sha": "0e93904f5c874af44a6e80bc03b73a956552d0f8",
+  "prompts": {},
+  "sessions": {
+    "s_51ed5f34d672b7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a04227-e8d3-7022-bafe-e6705494428b",
+        "model": "gpt-5.5"
+      },
+      "human_author": "tianhaonan <tianhaonan@lightchain.ltd>"
+    }
+  }
+}
